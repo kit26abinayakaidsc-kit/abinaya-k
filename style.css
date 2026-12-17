@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f4f9;
+    color: #222;
+    transition: 0.3s;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #202040;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #00d4ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #00d4ff;
+}
+
+.menu-btn, #themeBtn {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.menu-btn {
+    display: none;
+}
+
+section {
+    padding: 80px 10%;
+    min-height: 60vh;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    min-height: 85vh;
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.home h1 span,
+.heading span {
+    color: #007bff;
+}
+
+.home h3 {
+    margin-bottom: 20px;
+}
+
+.home p {
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.profile img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #007bff;
+}
+
+.heading {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.about-content h3 {
+    margin-top: 20px;
+    color: #007bff;
+}
+
+.skills-container,
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: #202040;
+    color: white;
+    padding: 18px 30px;
+    border-radius: 10px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    line-height: 1.7;
+}
+
+.project-card h3 {
+    color: #007bff;
+    margin-bottom: 12px;
+}
+
+.contact-content {
+    text-align: center;
+    line-height: 2.5;
+}
+
+.contact-content a {
+    color: #007bff;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #202040;
+    color: white;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: #151525;
+    color: white;
+}
+
+.dark-mode .project-card {
+    background: #292940;
+    color: white;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background: #202040;
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .profile img {
+        width: 180px;
+        height: 180px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}
